@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1,Kanal Adı 1
+http://yayin-linki-buraya.com/playlist.m3u8
+#EXTINF:-1,Kanal Adı 2
+http://diger-yayin-linki.com/yayin.mp4
